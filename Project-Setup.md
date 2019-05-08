@@ -31,12 +31,12 @@ Fork repo by going to Kelly’s repo and clicking “Fork” (top-right)
 
 You should be automatically directed to your fork of the repo.
 
-Go to your fork of Kelly’s repo, click on “Clone or Download” and copy the link (use SSH if you have SSH working on your computer (you’ll know if you’ve setup SSH before.  If you want to set it up, Google it, we won’t go over that here), otherwise use the HTTPS link.
+Go to your fork of the repo, click on “Clone or Download” and copy the link (use SSH if you have SSH working on your computer (you’ll know if you’ve setup SSH before.  If you want to set it up, Google it, we won’t go over that here), otherwise use the HTTPS link.
 	
 Open your git terminal and type “git clone <paste link here>”
 It’s gonna clone now
 Ok when it’s one, cd into the repo folder
-```cd VisualGit_SE701_2019_3	```
+```cd VisualGit_Victoria```
 Run 
 ```npm install```
 Run 
@@ -65,6 +65,6 @@ When you one to merge something into Kelly’s master, you need to go to your fo
 
 Over time, other people’s work gets merged into Kelly’s repo (upstream).  You will want to regularly update your local repo (your computer) with these changes, and then also update your fork (your remote repo) with these changes.
 
-To do this, read this https://github.com/kblincoe/VisualGit_SE701_2019_3/wiki/Updating-Your-Repo-With-Changes
+To do this, read this https://github.com/softeng-701/VisualGit_Victoria/wiki/Updating-Your-Repo-With-Changes
 
 Trouble shooting and the setup of this project was done by Benny and Zain
