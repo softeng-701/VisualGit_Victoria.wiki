@@ -1,4 +1,4 @@
-Welcome to the VisualGit_SE701_2019_3 wiki!
+Welcome to the VisualGit_Victoria wiki!
 
 Any configuration/troubleshooting problems should be here.
 
